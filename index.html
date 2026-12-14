@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lundgreen - Home</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="#top" aria-label="Lundgreen Hotel home">
+          <img src="imgs/lundgreen-logo.png" alt="Lundgreen Hotel" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#top">Hotel</a>
+          <a href="#welcome">Our rooms</a>
+          <a href="#dining">Dining</a>
+          <a href="#experiences">Experiences</a>
+          <a href="#day-use">Day use</a>
+          <a href="#events">Events &amp; wedding</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <span class="language-label">English</span>
+          <a class="button button--light button--header" href="#booking">Book now</a>
+        </div>
+
+        <details class="mobile-menu">
+          <summary aria-label="Open navigation menu"><span></span><span></span></summary>
+          <nav class="mobile-menu__links" aria-label="Mobile navigation">
+            <a href="#top">Hotel</a>
+            <a href="#welcome">Our rooms</a>
+            <a href="#dining">Dining</a>
+            <a href="#experiences">Experiences</a>
+            <a href="#day-use">Day use</a>
+            <a href="#events">Events &amp; wedding</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero__slides" aria-hidden="true">
+          <!-- The three local banner images rotate automatically; replace these paths to use different images. -->
+          <img class="hero__slide hero__slide--one" src="imgs/banner-hero.jpg" alt="" fetchpriority="high" />
+          <img class="hero__slide hero__slide--two" src="imgs/banner-hero2.jpg" alt="" />
+          <img class="hero__slide hero__slide--three" src="imgs/banner-hero3.jpg" alt="" />
+        </div>
+        <div class="hero__shade"></div>
+
+        <div class="hero__content">
+          <h1 id="hero-title">Lundgreen Hotel</h1>
+          <p>A peaceful countryside retreat where Nordic elegance embraces nature’s beauty.</p>
+        </div>
+
+      </section>
+
+      <section class="welcome section-cream" id="welcome" aria-labelledby="welcome-title">
+        <div class="welcome__cards">
+          <a class="welcome-card" href="#visit">
+            <div class="image-slot welcome-card__image" aria-hidden="true">
+              <video src="imgs/visit-us-video.mp4" autoplay muted loop playsinline preload="metadata"></video>
+            </div>
+            <span class="eyebrow">Visit us</span>
+            <span class="link-rule"></span>
+          </a>
+          <a class="welcome-card" href="#booking">
+            <div class="image-slot welcome-card__image" aria-hidden="true">
+              <video src="imgs/book-stay-video.mp4" autoplay muted loop playsinline preload="metadata"></video>
+            </div>
+            <span class="eyebrow">Book a stay</span>
+            <span class="link-rule"></span>
+          </a>
+          <a class="welcome-card" href="#dining">
+            <div class="image-slot welcome-card__image" aria-hidden="true">
+              <img src="imgs/section1-home-thrid-img.jpg" alt="" loading="lazy" />
+            </div>
+            <span class="eyebrow">Dining</span>
+            <span class="link-rule"></span>
+          </a>
+        </div>
+
+        <div class="welcome__copy">
+          <h2 id="welcome-title">Welcome to<br />Lundgreen Hotel</h2>
+          <p>
+            Discover a peaceful retreat surrounded by tranquil lakes, open fields and Nordic charm.
+            Settle into a private chalet, savour seasonal flavours from our farm, and unwind in the
+            warmth of our spa. Stay a little longer and let nature set the pace.
+          </p>
+          <a class="text-link" href="#newsletter">Sign up to Lundgreen letters</a>
+        </div>
+      </section>
+
+      <section class="activities section-white" id="experiences" aria-labelledby="activities-title">
+        <div class="section-heading">
+          <p class="eyebrow">Our activities</p>
+          <h2 id="activities-title">Enjoy a carefree stay</h2>
+        </div>
+
+        <div class="activity-grid">
+          <a class="activity-card" href="#experiences">
+            <!-- Image slot: spa and wellness. -->
+            <div class="image-slot activity-card__image" aria-hidden="true">
+              <img src="imgs/spa-home.jpg" alt="" loading="lazy" />
+            </div>
+            <div class="activity-card__copy">
+              <span class="eyebrow">Spa &amp; wellness</span>
+              <h3>Nordic Serenity</h3>
+            </div>
+            <span class="activity-card__arrow" aria-hidden="true"><img class="arrow-designed" src="imgs/arrow-designed.svg" alt="" /></span>
+          </a>
+          <a class="activity-card" href="#experiences">
+            <!-- Image slot: horseback riding and countryside. -->
+            <div class="image-slot activity-card__image" aria-hidden="true">
+              <img src="imgs/horse-riding-home.jpg" alt="" loading="lazy" />
+            </div>
+            <div class="activity-card__copy">
+              <span class="eyebrow">Horse riding</span>
+              <h3>Explore the Countryside</h3>
+            </div>
+            <span class="activity-card__arrow" aria-hidden="true"><img class="arrow-designed" src="imgs/arrow-designed.svg" alt="" /></span>
+          </a>
+          <a class="activity-card" href="#experiences">
+            <!-- Image slot: farm-to-table experience. -->
+            <div class="image-slot activity-card__image" aria-hidden="true">
+              <img src="imgs/farm-food-home.jpg" alt="" loading="lazy" />
+            </div>
+            <div class="activity-card__copy">
+              <span class="eyebrow">Farm-to-table</span>
+              <h3>A Taste of Nature</h3>
+            </div>
+            <span class="activity-card__arrow" aria-hidden="true"><img class="arrow-designed" src="imgs/arrow-designed.svg" alt="" /></span>
+          </a>
+          <a class="activity-card" id="day-use" href="#booking">
+            <!-- Image slot: a day at Lundgreen. -->
+            <div class="image-slot activity-card__image" aria-hidden="true">
+              <img src="imgs/countryside-home.webp" alt="" loading="lazy" />
+            </div>
+            <div class="activity-card__copy">
+              <span class="eyebrow">A day at Lundgreen</span>
+              <h3>Your Countryside Escape</h3>
+            </div>
+            <span class="activity-card__arrow" aria-hidden="true"><img class="arrow-designed" src="imgs/arrow-designed.svg" alt="" /></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="nature" aria-labelledby="nature-title">
+        <div class="nature__copy">
+          <p class="eyebrow">Room to breathe</p>
+          <h2 id="nature-title">Unwind in nature</h2>
+          <p>Relax, explore and reconnect with nature.</p>
+          <a class="round-link" href="#experiences" aria-label="Explore experiences"><img class="arrow-designed" src="imgs/arrow-designed.svg" alt="" /></a>
+        </div>
+        <div class="nature__gallery" id="gallery" aria-label="Image gallery">
+          <div class="image-slot nature__image nature__image--one" role="img" aria-label="A quiet moment surrounded by nature">
+            <img src="imgs/unwind1-home.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="image-slot nature__image nature__image--two" role="img" aria-label="Relaxing outdoors at Lundgreen Hotel">
+            <img src="imgs/unwind2-home.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="image-slot nature__image nature__image--three" role="img" aria-label="A peaceful nature retreat">
+            <img src="imgs/unwind3-home.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="image-slot nature__image nature__image--four" role="img" aria-label="A calm view of the countryside">
+            <img src="imgs/unwind4-home.jpg" alt="" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="booking" id="booking" aria-labelledby="booking-title">
+        <div class="booking__heading">
+          <span class="booking__line" aria-hidden="true"></span>
+          <h2 id="booking-title">Book room</h2>
+          <span class="booking__line" aria-hidden="true"></span>
+        </div>
+        <!-- Visual booking form only. Connect it to the reservation service when that is in scope. -->
+        <form class="booking-form">
+          <label class="booking-field">
+            <input type="date" name="check-in" aria-label="Check in" required />
+            <span class="booking-field__placeholder" aria-hidden="true">In</span>
+          </label>
+          <label class="booking-field">
+            <input type="date" name="check-out" aria-label="Check out" required />
+            <span class="booking-field__placeholder" aria-hidden="true">Out</span>
+          </label>
+          <label class="booking-field">
+            <span class="visually-hidden">Adults</span>
+            <select name="adults" aria-label="Adults">
+              <option value="" disabled selected>Adults</option>
+              <option value="2">2 adults</option>
+              <option value="1">1 adult</option>
+              <option value="3">3 adults</option>
+              <option value="4">4 adults</option>
+            </select>
+          </label>
+          <label class="booking-field">
+            <span class="visually-hidden">Children</span>
+            <select name="children" aria-label="Children">
+              <option value="" disabled selected>Children</option>
+              <option value="0">No children</option>
+              <option value="1">1 child</option>
+              <option value="2">2 children</option>
+            </select>
+          </label>
+          <button class="button button--light" type="button">Book a room</button>
+        </form>
+      </section>
+
+      <section class="dining section-cream" id="dining" aria-labelledby="dining-title">
+        <div class="section-heading section-heading--wide">
+          <p class="eyebrow">From the garden to the table</p>
+          <h2 id="dining-title">Where every season has a flavour</h2>
+          <p>
+            From seasonal dishes at Lundgreen Salonger to relaxed lunches at our lakeside bistro,
+            savour Nordic flavours crafted with fresh ingredients from our farm.
+          </p>
+        </div>
+
+        <div class="dining-grid">
+          <a class="dining-card" href="#dining">
+            <!-- Image slot: Lundgreen Salonger. -->
+            <div class="image-slot dining-card__image" aria-hidden="true">
+              <img src="imgs/salogner-home.jpg" alt="" loading="lazy" />
+            </div>
+            <h3>Lundgreen Salonger</h3>
+            <span class="dining-card__arrow" aria-hidden="true"><img class="arrow-designed" src="imgs/arrow-designed.svg" alt="" /></span>
+          </a>
+          <a class="dining-card" href="#dining">
+            <!-- Image slot: Lakeside Bistro & Bar. -->
+            <div class="image-slot dining-card__image" aria-hidden="true">
+              <img src="imgs/bar-home.avif" alt="" loading="lazy" />
+            </div>
+            <h3>Lakeside Bistro &amp; Bar</h3>
+            <span class="dining-card__arrow" aria-hidden="true"><img class="arrow-designed" src="imgs/arrow-designed.svg" alt="" /></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="events" id="events" aria-labelledby="events-title">
+        <div class="events__copy">
+          <p class="eyebrow">Gather here</p>
+          <h2 id="events-title">Weddings, celebrations and gatherings</h2>
+          <p>We’ll help you make your occasion feel entirely your own.</p>
+          <a class="button button--light" href="#contact">Read more</a>
+        </div>
+        <div class="image-slot events__image" role="img" aria-label="Image slot: weddings and gatherings">
+          <img src="imgs/flowers-home.jpg" alt="" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="visit-strip" id="visit" aria-label="Plan your visit">
+        <a class="visit-strip__card" href="#welcome">
+          <span class="visit-strip__media">
+            <img src="imgs/plan-visit-home.jpg" alt="Open countryside around the hotel" loading="lazy" />
+          </span>
+          <span class="visit-strip__content">
+            <span class="eyebrow">Plan your visit</span>
+            <span class="visit-strip__arrow" aria-hidden="true"><img class="arrow-designed" src="imgs/arrow-designed.svg" alt="" /></span>
+          </span>
+        </a>
+        <a class="visit-strip__card" href="#dining">
+          <span class="visit-strip__media">
+            <img src="imgs/farm-last_img-home.jpg" alt="Local farm produce and artisan food products" loading="lazy" />
+          </span>
+          <span class="visit-strip__content">
+            <span class="eyebrow">Savour Nordic flavours</span>
+            <span class="visit-strip__arrow" aria-hidden="true"><img class="arrow-designed" src="imgs/arrow-designed.svg" alt="" /></span>
+          </span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="site-footer__brand">
+        <a class="brand brand--footer" href="#top" aria-label="Back to top">
+          <img src="imgs/lundgreen-logo.png" alt="Lundgreen Hotel" />
+        </a>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-nav__group">
+          <p class="footer-nav__label">Explore</p>
+          <a href="#booking">Book a stay</a>
+          <a href="#welcome">Our Suites &amp; Chalets</a>
+          <a href="#dining">Dining</a>
+          <a href="#experiences">Experiences</a>
+          <a href="#day-use">Day Use</a>
+          <a href="#contact">Contact &amp; Location</a>
+        </div>
+        <div class="footer-nav__group">
+          <p class="footer-nav__label">More about Lundgreen</p>
+          <a href="#welcome">Our Story</a>
+          <a href="#events">Weddings &amp; Events</a>
+          <a href="#events">Corporate Gatherings</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#booking">Booking &amp; Cancellation Policy</a>
+          <a href="#contact">Privacy Policy</a>
+        </div>
+      </nav>
+
+      <div class="newsletter" id="newsletter">
+        <p class="eyebrow">Letters from Lundgreen</p>
+        <p>Discover seasonal experiences, country-side stories and special stays, delivered to your inbox.</p>
+        <span class="text-link">Sign up</span>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-socials" role="group" aria-label="Social media">
+          <img src="imgs/instagram.png" alt="Instagram" />
+          <img src="imgs/linkedin.png" alt="LinkedIn" />
+        </div>
+        <small>&copy; 2026 Lundgreen Hotel</small>
+      </div>
+    </footer>
+  </body>
+</html>
