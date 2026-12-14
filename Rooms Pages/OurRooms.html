@@ -74,6 +74,94 @@
         />
       </section>
 
+      <section class="room-details" aria-labelledby="room-details-title">
+        <div class="room-details__heading">
+          <p class="eyebrow">Our rooms</p>
+          <h2 id="room-details-title">Details that make you want to stay in</h2>
+        </div>
+
+        <article class="room-feature" aria-labelledby="countryside-suite-title">
+          <div
+            class="room-gallery"
+            data-room-gallery
+            role="group"
+            aria-label="Countryside Deluxe Suite photos"
+          >
+            <div class="room-gallery__frame" aria-live="polite">
+              <img
+                class="room-gallery__slide"
+                data-gallery-slide
+                src="/imgs/countryside-deluxe-suite1.webp"
+                alt="A fireside sitting area in the Countryside Deluxe Suite"
+                fetchpriority="high"
+              />
+              <img
+                class="room-gallery__slide"
+                data-gallery-slide
+                src="/imgs/countryside-deluxe-suite2.webp"
+                alt="The suite's king bed and spacious bathroom"
+                loading="lazy"
+                hidden
+              />
+              <img
+                class="room-gallery__slide"
+                data-gallery-slide
+                src="/imgs/countryside-deluxe-suite3.webp"
+                alt="A sunlit breakfast nook overlooking the fields"
+                loading="lazy"
+                hidden
+              />
+            </div>
+
+            <button
+              class="room-gallery__arrow room-gallery__arrow--previous"
+              type="button"
+              data-gallery-previous
+              aria-label="Previous photo"
+            >
+              <img src="../imgs/arrow-room.png" alt="" aria-hidden="true" />
+            </button>
+            <button
+              class="room-gallery__arrow room-gallery__arrow--next"
+              type="button"
+              data-gallery-next
+              aria-label="Next photo"
+            >
+              <img src="../imgs/arrow-room.png" alt="" aria-hidden="true" />
+            </button>
+            <div class="room-gallery__dots" role="group" aria-label="Choose a photo">
+              <button type="button" data-gallery-dot aria-label="Show photo 1" aria-pressed="true"></button>
+              <button type="button" data-gallery-dot aria-label="Show photo 2" aria-pressed="false"></button>
+              <button type="button" data-gallery-dot aria-label="Show photo 3" aria-pressed="false"></button>
+            </div>
+          </div>
+
+          <div class="room-feature__copy">
+            <p class="eyebrow">A countryside retreat</p>
+            <h3 id="countryside-suite-title">Countryside Deluxe Suite</h3>
+            <p class="room-feature__description">
+              Wake to gentle daylight and views across the fields and stables. Decorated in soft
+              neutral tones with natural wood and panoramic windows, this inviting suite is made
+              for quiet mornings and unhurried evenings.
+            </p>
+
+            <ul class="room-feature__amenities">
+              <li>45 m² · up to 2 guests</li>
+              <li>Complimentary minibar</li>
+              <li>King-size bed or twin beds on request</li>
+              <li>Kettle and organic tea selection</li>
+              <li>Reading chairs</li>
+              <li>Central heating</li>
+              <li>Rain shower</li>
+              <li>Private balcony with field views</li>
+            </ul>
+
+            <a class="room-feature__button" href="/index.html#booking">Check availability</a>
+            <p class="room-feature__note">Premium full board included with every stay.</p>
+          </div>
+        </article>
+      </section>
+
     </main>
     
     <footer class="site-footer" id="contact">
