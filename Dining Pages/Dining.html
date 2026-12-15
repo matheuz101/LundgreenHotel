@@ -6,7 +6,8 @@
     <title>Lundgreen - Dining</title>
     <link rel="stylesheet" href="/style.css">
     <link rel="stylesheet" href="Dining.css">
-    <link rel="icon" type="image/png" href="imgs/lundgreen-logo.png" />
+    <link rel="icon" type="image/png" href="../imgs/lundgreen-logo.png" />
+    <script src="Dining.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -15,29 +16,29 @@
           <img src="/imgs/lundgreen-logo.png" alt="Lundgreen Hotel" />
         </a>
 
-        <nav class="desktop-nav" aria-label="Main navigation">
-          <a href="/index.html">Hotel</a>
-          <a href="/Rooms Pages/OurRooms.html">Our rooms</a>
-          <a href="Dining.html">Dining</a>
-          <a href="#experiences">Experiences</a>
-          <a href="#day-use">Day use</a>
-          <a href="#events">Events &amp; wedding</a>
+        <nav class="desktop-nav" aria-label="Main navigation" data-aria-en="Main navigation" data-aria-sv="Huvudmeny">
+          <a href="/index.html" data-en="Hotel" data-sv="Hotell">Hotel</a>
+          <a href="/Rooms Pages/OurRooms.html" data-en="Our rooms" data-sv="Våra rum">Our rooms</a>
+          <a href="Dining.html" data-en="Dining" data-sv="Mat &amp; dryck">Dining</a>
+          <a href="#experiences" data-en="Experiences" data-sv="Upplevelser">Experiences</a>
+          <a href="#day-use" data-en="Day use" data-sv="Dagsbesök">Day use</a>
+          <a href="#events" data-en="Events &amp; wedding" data-sv="Event &amp; bröllop">Events &amp; wedding</a>
         </nav>
 
         <div class="site-header__actions">
-          <button class="language-label">English</button>
-          <a class="button button--light button--header" href="#booking">Book now</a>
+          <button class="language-label" type="button" data-language-toggle aria-label="Switch to Swedish" aria-pressed="false">English</button>
+          <a class="button button--light button--header" href="/index.html#booking" data-en="Book now" data-sv="Boka nu">Book now</a>
         </div>
 
         <details class="mobile-menu">
-          <summary aria-label="Open navigation menu"><span></span><span></span></summary>
-          <nav class="mobile-menu__links" aria-label="Mobile navigation">
-            <a href="/index.html">Hotel</a>
-            <a href="/Rooms Pages/OurRooms.html">Our rooms</a>
-            <a href="Dining.html">Dining</a>
-            <a href="#experiences">Experiences</a>
-            <a href="#day-use">Day use</a>
-            <a href="#events">Events &amp; wedding</a>
+          <summary aria-label="Open navigation menu" data-aria-en="Open navigation menu" data-aria-sv="Öppna menyn"><span></span><span></span></summary>
+          <nav class="mobile-menu__links" aria-label="Mobile navigation" data-aria-en="Mobile navigation" data-aria-sv="Mobilmeny">
+            <a href="/index.html" data-en="Hotel" data-sv="Hotell">Hotel</a>
+            <a href="/Rooms Pages/OurRooms.html" data-en="Our rooms" data-sv="Våra rum">Our rooms</a>
+            <a href="Dining.html" data-en="Dining" data-sv="Mat &amp; dryck">Dining</a>
+            <a href="#experiences" data-en="Experiences" data-sv="Upplevelser">Experiences</a>
+            <a href="#day-use" data-en="Day use" data-sv="Dagsbesök">Day use</a>
+            <a href="#events" data-en="Events &amp; wedding" data-sv="Event &amp; bröllop">Events &amp; wedding</a>
           </nav>
         </details>
       </div>
@@ -49,12 +50,154 @@
         <div class="hero__shade"></div>
 
         <div class="hero__content">
-          <h1 id="hero-title">Gastronomy &amp; Seasons</h1>
-          <p>Discover artisanal dining rooted in Swedish tradition, organic ingredients, and unhurried moments.</p>
+          <h1 id="hero-title" data-en="Gastronomy &amp; Seasons" data-sv="Gastronomi &amp; säsonger">Gastronomy &amp; Seasons</h1>
+          <p data-en="Discover artisanal dining rooted in Swedish tradition, organic ingredients, and unhurried moments." data-sv="Upptäck gastronomi med rötter i svensk tradition, ekologiska råvaror och stunder i lugn takt.">Discover artisanal dining rooted in Swedish tradition, organic ingredients, and unhurried moments.</p>
         </div>
       </section>
-    </main>
 
+      <section class="dining-intro" aria-labelledby="dining-intro-title">
+        <div class="dining-intro__copy">
+          <p class="dining-intro__eyebrow" data-en="Farm - to - Table" data-sv="Från gård till bord">Farm - to - Table</p>
+          <h2 id="dining-intro-title" data-en="Taste + Season" data-sv="Smak + säsong">Taste + Season</h2>
+          <p class="dining-intro__description" data-en="Rooted in the rhythm of the Swedish countryside, our kitchen honors simplicity, provenance, and craft. From morning harvests in our own greenhouses to curated pairings in our cellar, each dish reflects sustainable local produce and the timeless elegance of Nordic hospitality." data-sv="Med rötter i den svenska landsbygdens rytm hyllar vårt kök enkelhet, ursprung och hantverk. Från morgonens skörd i våra växthus till noggrant utvalda kombinationer i vinkällaren speglar varje rätt hållbara lokala råvaror och nordisk gästfrihet.">
+            Rooted in the rhythm of the Swedish countryside, our kitchen honors simplicity,
+            provenance, and craft. From morning harvests in our own greenhouses to curated pairings
+            in our cellar, each dish reflects sustainable local produce and the timeless elegance
+            of Nordic hospitality.
+          </p>
+        </div>
+
+        <img class="dining-intro__image" src="/imgs/section1-dining-img.avif" alt="Seasonal farm-to-table dining at Lundgreen Hotel" loading="lazy"/>
+      </section>
+
+      <section class="dining-spaces" id="restaurants" aria-labelledby="dining-spaces-title">
+        <div class="dining-spaces__inner">
+          <header class="dining-spaces__heading">
+            <p class="eyebrow" data-en="A place for every appetite" data-sv="En plats för varje smak">A place for every appetite</p>
+            <h2 id="dining-spaces-title" data-en="Restaurants, Bars &amp; Experiences" data-sv="Restauranger, barer &amp; upplevelser">Restaurants, Bars &amp; Experiences</h2>
+            <p data-en="Eight distinct settings, shaped by the landscape, the season and the pleasure of gathering around a table." data-sv="Åtta olika miljöer, präglade av landskapet, säsongen och glädjen i att samlas kring ett bord.">Eight distinct settings, shaped by the landscape, the season and the pleasure of gathering around a table.</p>
+          </header>
+
+          <div class="dining-filters" role="group" aria-label="Filter dining spaces by atmosphere" data-aria-en="Filter dining spaces by atmosphere" data-aria-sv="Filtrera matställen efter atmosfär">
+            <button class="dining-filter is-active" type="button" data-filter="all" aria-pressed="true" data-en="All" data-sv="Alla">All</button>
+            <button class="dining-filter" type="button" data-filter="fine-dining" aria-pressed="false" data-en="Fine dining" data-sv="Fine dining">Fine dining</button>
+            <button class="dining-filter" type="button" data-filter="lakeside-relaxed" aria-pressed="false" data-en="Lakeside &amp; relaxed" data-sv="Vid sjön &amp; avslappnat">Lakeside &amp; relaxed</button>
+            <button class="dining-filter" type="button" data-filter="contemporary-nordic" aria-pressed="false" data-en="Contemporary Nordic" data-sv="Modern nordisk">Contemporary Nordic</button>
+            <button class="dining-filter" type="button" data-filter="patisserie-conservatory" aria-pressed="false" data-en="Patisserie &amp; conservatory" data-sv="Pâtisserie &amp; vinterträdgård">Patisserie &amp; conservatory</button>
+            <button class="dining-filter" type="button" data-filter="cocktails-cellar" aria-pressed="false" data-en="Cocktails &amp; cellar" data-sv="Cocktails &amp; vinkällare">Cocktails &amp; cellar</button>
+            <button class="dining-filter" type="button" data-filter="private-interactive" aria-pressed="false" data-en="Private &amp; interactive" data-sv="Privat &amp; interaktivt">Private &amp; interactive</button>
+          </div>
+          <p class="visually-hidden" data-filter-status aria-live="polite">Showing all eight dining spaces.</p>
+
+          <div class="dining-grid" id="dining-grid">
+            <article class="restaurant-card" data-categories="fine-dining">
+              <img class="restaurant-card__image" src="/imgs/salogner-dining.avif" alt="Elegant dining room at Lundgreen Salonger" data-alt-en="Elegant dining room at Lundgreen Salonger" data-alt-sv="Elegant matsal på Lundgreen Salonger" loading="lazy" />
+              <div class="restaurant-card__content">
+                <p class="restaurant-card__atmosphere" data-en="Sophisticated &amp; garden-view" data-sv="Sofistikerat &amp; trädgårdsutsikt">Sophisticated &amp; garden-view</p>
+                <h3 data-en="Lundgreen Salonger" data-sv="Lundgreen Salonger">Lundgreen Salonger</h3>
+                <p class="restaurant-card__description" data-en="Our flagship restaurant, set inside the historic manor house, is dedicated to refined farm-to-table dining. Seasonal tasting menus highlight estate-grown produce in an elegant dining room overlooking the gardens." data-sv="Vår huvudrestaurang i den historiska herrgården är tillägnad förfinad gastronomi från jord till bord. Säsongens avsmakningsmenyer lyfter gårdens råvaror i en elegant matsal med utsikt över trädgårdarna.">Our flagship restaurant, set inside the historic manor house, is dedicated to refined farm-to-table dining. Seasonal tasting menus highlight estate-grown produce in an elegant dining room overlooking the gardens.</p>
+                <div class="restaurant-card__actions">
+                  <a class="restaurant-card__book" href="/index.html#booking" data-en="Book a table" data-sv="Boka bord">Book a table</a>
+                  <a class="restaurant-card__explore" href="#reservations" data-en="Explore" data-sv="Utforska">Explore</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="restaurant-card" data-categories="lakeside-relaxed">
+              <img class="restaurant-card__image" src="/imgs/bar-lago-dining.jpg" alt="Dining beside the lake at the Bistro &amp; Lake Bar" data-alt-en="Dining beside the lake at the Bistro &amp; Lake Bar" data-alt-sv="Måltid vid sjön på Bistro &amp; Bar vid sjön" loading="lazy" />
+              <div class="restaurant-card__content">
+                <p class="restaurant-card__atmosphere" data-en="Lakeside &amp; relaxed" data-sv="Vid sjön &amp; avslappnat">Lakeside &amp; relaxed</p>
+                <h3 data-en="Bistro &amp; Lake Bar" data-sv="Bistro &amp; Bar vid sjön">Bistro &amp; Lake Bar</h3>
+                <p class="restaurant-card__description" data-en="A laid-back setting right at the water’s edge, designed for light lakeside lunches, unhurried afternoon teas, and signature botanical cocktails as the sun sets over the water." data-sv="En avslappnad miljö alldeles vid strandkanten, skapad för lätta luncher vid sjön, rofyllt afternoon tea och signaturcocktails i solnedgången.">A laid-back setting right at the water’s edge, designed for light lakeside lunches, unhurried afternoon teas, and signature botanical cocktails as the sun sets over the water.</p>
+                <div class="restaurant-card__actions">
+                  <a class="restaurant-card__book" href="/index.html#booking" data-en="Book a table" data-sv="Boka bord">Book a table</a>
+                  <a class="restaurant-card__explore" href="#reservations" data-en="Explore" data-sv="Utforska">Explore</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="restaurant-card" data-categories="cocktails-cellar private-interactive">
+              <img class="restaurant-card__image" src="/imgs/adega-dining.jpg" alt="Stone wine cellar prepared for a private tasting" data-alt-en="Stone wine cellar prepared for a private tasting" data-alt-sv="Vinkällare i sten för en privat provning" loading="lazy" />
+              <div class="restaurant-card__content">
+                <p class="restaurant-card__atmosphere" data-en="Exclusive stone cellar" data-sv="Exklusiv stenkällare">Exclusive stone cellar</p>
+                <h3 data-en="The Wine Cellar" data-sv="Vinkällaren">The Wine Cellar</h3>
+                <p class="restaurant-card__description" data-en="An intimate subterranean sanctuary built in natural stone, reserved for private wine tastings and bespoke multi-course dinners paired with rare, small-batch vintages." data-sv="En intim underjordisk tillflyktsort i natursten, reserverad för privata vinprovningar och skräddarsydda middagar med utvalda, småskaliga årgångar.">An intimate subterranean sanctuary built in natural stone, reserved for private wine tastings and bespoke multi-course dinners paired with rare, small-batch vintages.</p>
+                <div class="restaurant-card__actions">
+                  <a class="restaurant-card__book" href="/index.html#booking" data-en="Book a table" data-sv="Boka bord">Book a table</a>
+                  <a class="restaurant-card__explore" href="#reservations" data-en="Explore" data-sv="Utforska">Explore</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="restaurant-card" data-categories="contemporary-nordic">
+              <img class="restaurant-card__image" src="/imgs/brasserie-dining.avif" alt="Seasonal dishes at Älv Brasserie" data-alt-en="Seasonal dishes at Älv Brasserie" data-alt-sv="Säsongsrätter på Älv Brasserie" loading="lazy" />
+              <div class="restaurant-card__content">
+                <p class="restaurant-card__atmosphere" data-en="Warm &amp; open-kitchen" data-sv="Varmt &amp; öppet kök">Warm &amp; open-kitchen</p>
+                <h3 data-en="Älv Brasserie" data-sv="Älv Brasserie">Älv Brasserie</h3>
+                <p class="restaurant-card__description" data-en="Inspired by traditional Scandinavian brasseries, combining modern technique with regional ingredients. Expect locally raised meats, seasonal vegetables, wild mushrooms, and open-fire grilled fish amid natural wood, stone, and warm amber light." data-sv="Inspirerat av traditionella skandinaviska brasserier där modern teknik möter regionala råvaror. Njut av lokalt kött, säsongsgrönsaker, vildsvamp och glödstekt fisk bland naturträ, sten och öppet kök.">Inspired by traditional Scandinavian brasseries, combining modern technique with regional ingredients. Expect locally raised meats, seasonal vegetables, wild mushrooms, and open-fire grilled fish amid natural wood, stone, and warm amber light.</p>
+                <div class="restaurant-card__actions">
+                  <a class="restaurant-card__book" href="/index.html#booking" data-en="Book a table" data-sv="Boka bord">Book a table</a>
+                  <a class="restaurant-card__explore" href="#reservations" data-en="Explore" data-sv="Utforska">Explore</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="restaurant-card" data-categories="patisserie-conservatory">
+              <img class="restaurant-card__image" src="/imgs/patisserie-dining.jpg" alt="Handmade pastries at Saffran Pâtisserie" data-alt-en="Handmade pastries at Saffran Pâtisserie" data-alt-sv="Hantverksbakverk på Saffran Pâtisserie" loading="lazy" />
+              <div class="restaurant-card__content">
+                <p class="restaurant-card__atmosphere" data-en="Delicate &amp; artisanal" data-sv="Delikat &amp; hantverksmässigt">Delicate &amp; artisanal</p>
+                <h3 data-en="Saffran Pâtisserie" data-sv="Saffran Pâtisserie">Saffran Pâtisserie</h3>
+                <p class="restaurant-card__description" data-en="Dedicated to Nordic baking traditions and classic European pâtisserie. Serving flaky croissants, cinnamon rolls, cardamom buns, seasonal tarts, handcrafted chocolates, and specialty coffees surrounded by light marble, glass displays, and brass accents." data-sv="Tillägnat nordisk baktradition och klassisk europeisk pâtisserie. Serverar croissanter, kanelbullar, kardemummabullar, säsongspajer, hantverkspraliner och specialkaffe i en miljö av ljus marmor och mässing.">Dedicated to Nordic baking traditions and classic European pâtisserie. Serving flaky croissants, cinnamon rolls, cardamom buns, seasonal tarts, handcrafted chocolates, and specialty coffees surrounded by light marble, glass displays, and brass accents.</p>
+                <div class="restaurant-card__actions">
+                  <a class="restaurant-card__book" href="/index.html#booking" data-en="Book a table" data-sv="Boka bord">Book a table</a>
+                  <a class="restaurant-card__explore" href="#reservations" data-en="Explore" data-sv="Utforska">Explore</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="restaurant-card" data-categories="patisserie-conservatory lakeside-relaxed">
+              <img class="restaurant-card__image" src="/imgs/vintertradgarden-dining.avif" alt="Bright conservatory dining at Vinterträdgården" data-alt-en="Bright conservatory dining at Vinterträdgården" data-alt-sv="Ljust orangeri på Vinterträdgården" loading="lazy" />
+              <div class="restaurant-card__content">
+                <p class="restaurant-card__atmosphere" data-en="Sunlit glasshouse" data-sv="Soligt glashus">Sunlit glasshouse</p>
+                <h3 data-en="Vinterträdgården" data-sv="Vinterträdgården">Vinterträdgården</h3>
+                <p class="restaurant-card__description" data-en="Inspired by Scandinavian winter gardens, this glass-enclosed conservatory is devoted to daytime dining and weekend brunches—featuring artisanal soups, seasonal salads, regional cheeses, sourdough breads, and botanical infusions bathed in natural light." data-sv="Inspirerat av skandinaviska vinterträdgårdar är detta inglasade orangeri tillägnat dagservering och bruncher med hantverkssoppor, säsongssallader, lokala ostar, surdegsbröd och botaniska infusioner i flödande dagsljus.">Inspired by Scandinavian winter gardens, this glass-enclosed conservatory is devoted to daytime dining and weekend brunches—featuring artisanal soups, seasonal salads, regional cheeses, sourdough breads, and botanical infusions bathed in natural light.</p>
+                <div class="restaurant-card__actions">
+                  <a class="restaurant-card__book" href="/index.html#booking" data-en="Book a table" data-sv="Boka bord">Book a table</a>
+                  <a class="restaurant-card__explore" href="#reservations" data-en="Explore" data-sv="Utforska">Explore</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="restaurant-card" data-categories="cocktails-cellar">
+              <img class="restaurant-card__image" src="/imgs/cocktail-bar-dining.avif" alt="Botanical cocktails at Norr Lounge" data-alt-en="Botanical cocktails at Norr Lounge" data-alt-sv="Botaniska cocktails på Norr Lounge" loading="lazy" />
+              <div class="restaurant-card__content">
+                <p class="restaurant-card__atmosphere" data-en="Cosy &amp; fireside" data-sv="Ombonat &amp; vid brasan">Cosy &amp; fireside</p>
+                <h3 data-en="Norr Lounge" data-sv="Norr Lounge">Norr Lounge</h3>
+                <p class="restaurant-card__description" data-en="A sophisticated cocktail lounge crafting signature drinks inspired by Northern European landscapes and botanicals. Settle into leather armchairs beside the fireplace with dark timber, a stone bar counter, rare spirits, and evening small plates." data-sv="En sofistikerad cocktaillounge med signaturdrinkar inspirerade av nordiska landskap och växter. Slå dig ner i läderfåtöljer vid den öppna spisen med mörkt trä, stendisk, utvalda destillat och smårätter.">A sophisticated cocktail lounge crafting signature drinks inspired by Northern European landscapes and botanicals. Settle into leather armchairs beside the fireplace with dark timber, a stone bar counter, rare spirits, and evening small plates.</p>
+                <div class="restaurant-card__actions">
+                  <a class="restaurant-card__book" href="/index.html#booking" data-en="Book a table" data-sv="Boka bord">Book a table</a>
+                  <a class="restaurant-card__explore" href="#reservations" data-en="Explore" data-sv="Utforska">Explore</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="restaurant-card" data-categories="private-interactive fine-dining">
+              <img class="restaurant-card__image" src="/imgs/menu-degustacao-dining.avif" alt="Seasonal tasting menu at the Chef’s Table" data-alt-en="Seasonal tasting menu at the Chef’s Table" data-alt-sv="Säsongsmeny vid kockens bord" loading="lazy" />
+              <div class="restaurant-card__content">
+                <p class="restaurant-card__atmosphere" data-en="Interactive &amp; intimate" data-sv="Interaktivt &amp; intimt">Interactive &amp; intimate</p>
+                <h3 data-en="The Chef’s Table at Lundgreen" data-sv="Kockens bord på Lundgreen">The Chef’s Table at Lundgreen</h3>
+                <p class="restaurant-card__description" data-en="An intimate gathering for small groups hosted directly by our executive chef. Guests experience a multi-course seasonal tasting menu crafted from estate-harvested ingredients around a handcrafted central table with a partial view into the kitchen." data-sv="En intim upplevelse för mindre sällskap under ledning av vår köksmästare. Gästerna följer en säsongsbetonad avsmakningsmeny med råvaror skördade på gården kring ett handgjort centralbord med insyn i köket.">An intimate gathering for small groups hosted directly by our executive chef. Guests experience a multi-course seasonal tasting menu crafted from estate-harvested ingredients around a handcrafted central table with a partial view into the kitchen.</p>
+                <div class="restaurant-card__actions">
+                  <a class="restaurant-card__book" href="/index.html#booking" data-en="Book a table" data-sv="Boka bord">Book a table</a>
+                  <a class="restaurant-card__explore" href="#reservations" data-en="Explore" data-sv="Utforska">Explore</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
     <footer class="site-footer" id="contact">
       <div class="site-footer__brand">
         <a class="brand brand--footer" href="/index.html" aria-label="Back to top">
@@ -62,35 +205,35 @@
         </a>
       </div>
 
-      <nav class="footer-nav" aria-label="Footer navigation">
+      <nav class="footer-nav" aria-label="Footer navigation" data-aria-en="Footer navigation" data-aria-sv="Sidfotsmeny">
         <div class="footer-nav__group">
-          <p class="footer-nav__label">Explore</p>
-          <a href="#booking">Book a stay</a>
-          <a href="/Rooms Pages/OurRooms.html">Our Suites &amp; Chalets</a>
-          <a href="Dining.html">Dining</a>
-          <a href="#experiences">Experiences</a>
-          <a href="#day-use">Day Use</a>
-          <a href="#contact">Contact &amp; Location</a>
+          <p class="footer-nav__label" data-en="Explore" data-sv="Upptäck">Explore</p>
+          <a href="/index.html#booking" data-en="Book a stay" data-sv="Boka vistelse">Book a stay</a>
+          <a href="/Rooms Pages/OurRooms.html" data-en="Our Suites &amp; Chalets" data-sv="Våra sviter &amp; chalets">Our Suites &amp; Chalets</a>
+          <a href="Dining.html" data-en="Dining" data-sv="Mat &amp; dryck">Dining</a>
+          <a href="#experiences" data-en="Experiences" data-sv="Upplevelser">Experiences</a>
+          <a href="#day-use" data-en="Day Use" data-sv="Dagsbesök">Day Use</a>
+          <a href="#contact" data-en="Contact &amp; Location" data-sv="Kontakt &amp; hitta hit">Contact &amp; Location</a>
         </div>
         <div class="footer-nav__group">
-          <p class="footer-nav__label">More about Lundgreen</p>
-          <a href="/index.html">Our Story</a>
-          <a href="#events">Weddings &amp; Events</a>
-          <a href="#events">Corporate Gatherings</a>
-          <a href="#gallery">Gallery</a>
-          <a href="#booking">Booking &amp; Cancellation Policy</a>
-          <a href="#contact">Privacy Policy</a>
+          <p class="footer-nav__label" data-en="More about Lundgreen" data-sv="Mer om Lundgreen">More about Lundgreen</p>
+          <a href="/index.html" data-en="Our Story" data-sv="Vår historia">Our Story</a>
+          <a href="#events" data-en="Weddings &amp; Events" data-sv="Bröllop &amp; event">Weddings &amp; Events</a>
+          <a href="#events" data-en="Corporate Gatherings" data-sv="Företagsevent">Corporate Gatherings</a>
+          <a href="#gallery" data-en="Gallery" data-sv="Galleri">Gallery</a>
+          <a href="/index.html#booking" data-en="Booking &amp; Cancellation Policy" data-sv="Boknings- &amp; avbokningsvillkor">Booking &amp; Cancellation Policy</a>
+          <a href="#contact" data-en="Privacy Policy" data-sv="Integritetspolicy">Privacy Policy</a>
         </div>
       </nav>
 
       <div class="newsletter" id="newsletter">
-        <p class="eyebrow">Letters from Lundgreen</p>
-        <p>Discover seasonal experiences, country-side stories and special stays, delivered to your inbox.</p>
-        <span class="text-link">Sign up</span>
+        <p class="eyebrow" data-en="Letters from Lundgreen" data-sv="Hälsningar från Lundgreen">Letters from Lundgreen</p>
+        <p data-en="Discover seasonal experiences, country-side stories and special stays, delivered to your inbox." data-sv="Få säsongens upplevelser, berättelser från landsbygden och utvalda vistelser direkt till din inkorg.">Discover seasonal experiences, country-side stories and special stays, delivered to your inbox.</p>
+        <span class="text-link" data-en="Sign up" data-sv="Prenumerera">Sign up</span>
       </div>
 
       <div class="footer-bottom">
-        <div class="footer-socials" role="group" aria-label="Social media">
+        <div class="footer-socials" role="group" aria-label="Social media" data-aria-en="Social media" data-aria-sv="Sociala medier">
           <img src="/imgs/instagram.png" alt="Instagram" />
           <img src="/imgs/linkedin.png" alt="LinkedIn" />
         </div>

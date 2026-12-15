@@ -1,0 +1,331 @@
+.dining-intro {
+  display: grid;
+  width: min(100%, 1440px);
+  min-height: 440px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(48px, 8vw, 112px);
+  margin-inline: auto;
+  padding: 72px clamp(32px, 5vw, 72px);
+  background: #fff;
+}
+
+.dining-intro__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.35 / 1;
+  object-fit: cover;
+}
+
+.dining-intro__copy {
+  max-width: 540px;
+}
+
+.dining-intro__eyebrow {
+  margin-bottom: 3px;
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+.dining-intro__copy h2 {
+  margin-bottom: 22px;
+  font-size: clamp(2rem, 3.1vw, 2.65rem);
+  line-height: 1.12;
+}
+
+.dining-intro__description {
+  max-width: 540px;
+  margin-bottom: 0;
+  color: #373a35;
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 760px) {
+  .dining-intro {
+    min-height: 0;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-block: 58px;
+  }
+
+  .dining-intro__image {
+    aspect-ratio: 1.28 / 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .dining-intro {
+    padding-inline: 22px;
+  }
+
+  .dining-intro__copy h2 {
+    font-size: 2rem;
+  }
+}
+
+.dining-spaces {
+  padding: clamp(88px, 9vw, 136px) var(--page-gutter) clamp(96px, 10vw, 144px);
+  background: #fff;
+  color: #000;
+}
+
+.dining-spaces__inner {
+  width: min(100%, 1520px);
+  margin-inline: auto;
+}
+
+.dining-spaces__heading {
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.dining-spaces__heading .eyebrow {
+  margin-bottom: 12px;
+  color: #625d55;
+  font-size: 0.72rem;
+}
+
+.dining-spaces__heading h2,
+.dining-reservations h2 {
+  margin-bottom: 20px;
+  font-size: clamp(2.2rem, 4.1vw, 3.7rem);
+  line-height: 1.08;
+}
+
+.dining-spaces__heading > p:last-child,
+.dining-reservations__inner > p:not(.eyebrow) {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #373a35;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.dining-filters {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: clamp(40px, 5vw, 68px) 0 42px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(23, 25, 22, 0.16);
+}
+
+.dining-filter {
+  flex: 0 0 auto;
+  padding: 10px 14px;
+  border: 0;
+  background: transparent;
+  color: #171916;
+  cursor: pointer;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  transition: background-color 160ms ease;
+}
+
+.dining-filter:hover,
+.dining-filter.is-active {
+  background: #e9d2ac;
+}
+
+.dining-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(48px, 5vw, 76px) clamp(22px, 3vw, 44px);
+}
+
+.restaurant-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.restaurant-card[hidden] {
+  display: none;
+}
+
+.restaurant-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  background: #d9d9d9;
+  object-fit: cover;
+}
+
+.restaurant-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding-top: 18px;
+}
+
+.restaurant-card__atmosphere {
+  margin-bottom: 8px;
+  color: var(--forest);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.095em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.restaurant-card h3 {
+  margin-bottom: 11px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.65rem, 2vw, 2.15rem);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.restaurant-card__description {
+  max-width: 52ch;
+  margin-bottom: 24px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.62;
+}
+
+.restaurant-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+  margin-top: auto;
+  padding-top: 2px;
+}
+
+.restaurant-card__book {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 18px;
+  border: 1px solid var(--forest);
+  border-radius: 999px;
+  background: var(--forest);
+  color: #fff;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.065em;
+  text-align: center;
+  text-transform: uppercase;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.restaurant-card__book:hover {
+  border-color: var(--forest-deep);
+  background: var(--forest-deep);
+  color: #fff;
+}
+
+.restaurant-card__explore {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  color: var(--forest);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-transform: uppercase;
+}
+
+.dining-reservations {
+  padding: clamp(76px, 9vw, 128px) var(--page-gutter);
+  border-top: 1px solid #e9d2ac;
+  background: #fff;
+  color: #000;
+  text-align: center;
+}
+
+.dining-reservations__inner {
+  width: min(100%, 820px);
+  margin-inline: auto;
+}
+
+.dining-reservations .eyebrow {
+  margin-bottom: 12px;
+  color: #625d55;
+  font-size: 0.72rem;
+}
+
+.dining-reservations h2 {
+  margin-bottom: 18px;
+}
+
+.dining-reservations__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px 28px;
+  margin-top: 32px;
+}
+
+@media (min-width: 1800px) {
+  .dining-spaces__inner {
+    width: min(100%, 1680px);
+  }
+
+  .dining-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1120px) {
+  .dining-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .dining-filters {
+    justify-content: flex-start;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+  }
+}
+
+@media (max-width: 700px) {
+  .dining-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 52px;
+  }
+
+  .restaurant-card__image {
+    aspect-ratio: 1.45 / 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .dining-spaces,
+  .dining-reservations {
+    padding-inline: 22px;
+  }
+
+  .dining-spaces__heading h2,
+  .dining-reservations h2 {
+    font-size: 2rem;
+  }
+
+  .dining-filters {
+    margin-bottom: 32px;
+  }
+
+  .dining-filter {
+    padding-inline: 12px;
+    font-size: 0.66rem;
+  }
+
+  .restaurant-card h3 {
+    font-size: 1.75rem;
+  }
+}
