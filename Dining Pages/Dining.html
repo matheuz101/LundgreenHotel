@@ -9,6 +9,93 @@
     <link rel="icon" type="image/png" href="imgs/lundgreen-logo.png" />
 </head>
 <body>
-    
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="/index.html" aria-label="Lundgreen Hotel home">
+          <img src="/imgs/lundgreen-logo.png" alt="Lundgreen Hotel" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="/index.html">Hotel</a>
+          <a href="/Rooms Pages/OurRooms.html">Our rooms</a>
+          <a href="Dining.html">Dining</a>
+          <a href="#experiences">Experiences</a>
+          <a href="#day-use">Day use</a>
+          <a href="#events">Events &amp; wedding</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <button class="language-label">English</button>
+          <a class="button button--light button--header" href="#booking">Book now</a>
+        </div>
+
+        <details class="mobile-menu">
+          <summary aria-label="Open navigation menu"><span></span><span></span></summary>
+          <nav class="mobile-menu__links" aria-label="Mobile navigation">
+            <a href="/index.html">Hotel</a>
+            <a href="/Rooms Pages/OurRooms.html">Our rooms</a>
+            <a href="Dining.html">Dining</a>
+            <a href="#experiences">Experiences</a>
+            <a href="#day-use">Day use</a>
+            <a href="#events">Events &amp; wedding</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <img class="hero__image" src="/imgs/dining-banner.avif" alt="" fetchpriority="high" />
+        <div class="hero__shade"></div>
+
+        <div class="hero__content">
+          <h1 id="hero-title">Gastronomy &amp; Seasons</h1>
+          <p>Discover artisanal dining rooted in Swedish tradition, organic ingredients, and unhurried moments.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="site-footer__brand">
+        <a class="brand brand--footer" href="/index.html" aria-label="Back to top">
+          <img src="/imgs/lundgreen-logo.png" alt="Lundgreen Hotel" />
+        </a>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-nav__group">
+          <p class="footer-nav__label">Explore</p>
+          <a href="#booking">Book a stay</a>
+          <a href="/Rooms Pages/OurRooms.html">Our Suites &amp; Chalets</a>
+          <a href="Dining.html">Dining</a>
+          <a href="#experiences">Experiences</a>
+          <a href="#day-use">Day Use</a>
+          <a href="#contact">Contact &amp; Location</a>
+        </div>
+        <div class="footer-nav__group">
+          <p class="footer-nav__label">More about Lundgreen</p>
+          <a href="/index.html">Our Story</a>
+          <a href="#events">Weddings &amp; Events</a>
+          <a href="#events">Corporate Gatherings</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#booking">Booking &amp; Cancellation Policy</a>
+          <a href="#contact">Privacy Policy</a>
+        </div>
+      </nav>
+
+      <div class="newsletter" id="newsletter">
+        <p class="eyebrow">Letters from Lundgreen</p>
+        <p>Discover seasonal experiences, country-side stories and special stays, delivered to your inbox.</p>
+        <span class="text-link">Sign up</span>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-socials" role="group" aria-label="Social media">
+          <img src="/imgs/instagram.png" alt="Instagram" />
+          <img src="/imgs/linkedin.png" alt="LinkedIn" />
+        </div>
+        <small>&copy; 2026 Lundgreen Hotel</small>
+      </div>
+    </footer>
 </body>
 </html>
