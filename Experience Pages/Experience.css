@@ -301,3 +301,121 @@
     transition: none;
   }
 }
+
+.experience-best {
+  padding-block: clamp(58px, 7vw, 96px);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.experience-best__inner {
+  width: min(100%, 1280px);
+  margin-inline: auto;
+  padding-inline: var(--page-gutter);
+}
+
+.experience-best__inner > h2 {
+  margin-bottom: clamp(28px, 4vw, 52px);
+  font-size: clamp(2rem, 3.2vw, 2.8rem);
+  line-height: 1.15;
+  text-align: center;
+}
+
+.experience-best__item {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 56px);
+  padding-block: clamp(24px, 3vw, 38px);
+  border-bottom: 1px solid rgba(23, 25, 22, 0.2);
+}
+
+.experience-best__item:first-child {
+  padding-top: 0;
+}
+
+.experience-best__item:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.experience-best__image-slot {
+  width: 100%;
+  aspect-ratio: 1.62 / 1;
+  overflow: hidden;
+  background: #d9d9d9;
+}
+
+.experience-best__image-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.experience-best__copy {
+  max-width: 500px;
+}
+
+.experience-best__copy h3 {
+  margin-bottom: 14px;
+  font-size: clamp(1.35rem, 1.8vw, 1.75rem);
+  line-height: 1.15;
+}
+
+.experience-best__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.experience-best__link img {
+  width: 20px;
+  height: 20px;
+  transition: transform 180ms ease;
+}
+
+.experience-best__link:hover img {
+  transform: translateX(4px);
+}
+
+.experience-best__copy p {
+  max-width: 470px;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .experience-best {
+    padding-block: 54px;
+  }
+
+  .experience-best__inner {
+    padding-inline: 22px;
+  }
+
+  .experience-best__inner > h2 {
+    margin-bottom: 30px;
+    font-size: 2rem;
+  }
+
+  .experience-best__item {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding-block: 28px;
+  }
+
+  .experience-best__item:first-child {
+    padding-top: 0;
+  }
+
+  .experience-best__image-slot {
+    aspect-ratio: 1.55 / 1;
+  }
+
+  .experience-best__copy h3 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+  }
+}
