@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lundgreen - Events &amp; Weddings</title>
+    <link rel="icon" type="image/png" href="../imgs/lundgreen-logo.png">
+    <link rel="stylesheet" href="Events.css">
+    <link rel="stylesheet" href="../style.css">
+    <script src="Events.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="../index.html" aria-label="Lundgreen Hotel home">
+          <img src="../imgs/lundgreen-logo.png" alt="Lundgreen Hotel" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation" data-aria-en="Main navigation" data-aria-sv="Huvudmeny">
+          <a href="../index.html" data-en="Hotel" data-sv="Hotell">Hotel</a>
+          <a href="../Rooms%20Pages/OurRooms.html" data-en="Our rooms" data-sv="Våra rum">Our rooms</a>
+          <a href="../Dining%20Pages/Dining.html" data-en="Dining" data-sv="Mat &amp; dryck">Dining</a>
+          <a href="../Experience%20Pages/Experience.html" data-en="Experiences" data-sv="Upplevelser">Experiences</a>
+          <a href="../Dayuse%20Pages/Dayuse.html" data-en="Day use" data-sv="Dagsbesök">Day use</a>
+          <a href="Events.html" data-en="Events &amp; wedding" data-sv="Event &amp; bröllop">Events &amp; wedding</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <button class="language-label" type="button" data-language-toggle aria-label="Switch to Swedish" aria-pressed="false">English</button>
+          <a class="button button--light button--header" href="../index.html#booking" data-en="Book now" data-sv="Boka nu">Book now</a>
+        </div>
+
+        <details class="mobile-menu">
+          <summary aria-label="Open navigation menu" data-aria-en="Open navigation menu" data-aria-sv="Öppna menyn"><span></span><span></span></summary>
+          <nav class="mobile-menu__links" aria-label="Mobile navigation" data-aria-en="Mobile navigation" data-aria-sv="Mobilmeny">
+            <a href="../index.html" data-en="Hotel" data-sv="Hotell">Hotel</a>
+            <a href="../Rooms%20Pages/OurRooms.html" data-en="Our rooms" data-sv="Våra rum">Our rooms</a>
+            <a href="../Dining%20Pages/Dining.html" data-en="Dining" data-sv="Mat &amp; dryck">Dining</a>
+            <a href="../Experience%20Pages/Experience.html" data-en="Experiences" data-sv="Upplevelser">Experiences</a>
+            <a href="../Dayuse%20Pages/Dayuse.html" data-en="Day use" data-sv="Dagsbesök">Day use</a>
+            <a href="Events.html" data-en="Events &amp; wedding" data-sv="Event &amp; bröllop">Events &amp; wedding</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <img class="hero__image" src="../imgs/events-banner.avif" alt="" fetchpriority="high" />
+        <div class="hero__shade"></div>
+        <div class="hero__content">
+          <h1 id="hero-title" data-en="Gatherings &amp; Celebrations" data-sv="Sammankomster &amp; firanden">Gatherings &amp; Celebrations</h1>
+          <p data-en="From lakeside weddings to intimate executive retreats, every occasion is thoughtfully crafted around our Nordic estate." data-sv="Från bröllop vid sjön till intima ledningsretreater – varje tillfälle formas med omsorg kring vår nordiska gård.">From lakeside weddings to intimate executive retreats, every occasion is thoughtfully crafted around our Nordic estate.</p>
+        </div>
+      </section>
+
+      <section class="ev-intro" id="events" aria-labelledby="ev-intro-title">
+        <h2 id="ev-intro-title" data-en="Meetings and celebrations" data-sv="Möten och firanden">Meetings and celebrations</h2>
+        <a class="ev-more" href="#venues">
+          <span data-en="Explore our event spaces" data-sv="Upptäck våra festlokaler">Explore our event spaces</span>
+        </a>
+      </section>
+
+      <section class="ev-types" aria-label="Types of events" data-aria-en="Types of events" data-aria-sv="Typer av evenemang">
+        <article class="ev-type">
+          <img class="ev-type__img" src="../imgs/wedding-card-events.avif" alt="A wedding celebration at Lundgreen" data-alt-en="A wedding celebration at Lundgreen" data-alt-sv="Ett bröllopsfirande på Lundgreen" loading="lazy" />
+          <div class="ev-type__card">
+            <h3 data-en="Weddings" data-sv="Bröllop">Weddings</h3>
+            <p data-en="Begin your next chapter surrounded by tranquil meadows and birch forests at Lundgreen Hotel. Our dedicated team is here to look after your vision from beginning to end, tailoring every detail for you. Discover our historic halls and lakeside grounds, available for exclusive hire for an unforgettable Swedish wedding." data-sv="Börja ert nästa kapitel omgivna av stilla ängar och björkskogar på Lundgreen Hotel. Vårt engagerade team hjälper er från första idé till sista detalj. Upptäck våra historiska salar och områden vid sjön, tillgängliga för exklusiv uthyrning för ett oförglömligt svenskt bröllop.">Begin your next chapter surrounded by tranquil meadows and birch forests at Lundgreen Hotel. Our dedicated team is here to look after your vision from beginning to end, tailoring every detail for you. Discover our historic halls and lakeside grounds, available for exclusive hire for an unforgettable Swedish wedding.</p>
+            <a class="ev-btn" href="#event-contact" data-en="Explore weddings" data-sv="Upptäck bröllop">Explore weddings</a>
+          </div>
+        </article>
+        <article class="ev-type">
+          <img class="ev-type__img" src="../imgs/meetings-card-events.avif" alt="A meeting space at Lundgreen" data-alt-en="A meeting space at Lundgreen" data-alt-sv="En möteslokal på Lundgreen" loading="lazy" />
+          <div class="ev-type__card">
+            <h3 data-en="Meetings" data-sv="Möten">Meetings</h3>
+            <p data-en="Our secluded timber salons and private lakeside rooms provide everything you need to host focused meetings away from the rush of the city. Explore our versatile estate spaces for exclusive hire, complete with seasonal farm-to-table dining and restorative outdoor breaks." data-sv="Våra avskilda träsalonger och privata rum vid sjön erbjuder allt för fokuserade möten långt från stadens tempo. Upptäck våra mångsidiga lokaler för exklusiv uthyrning, med säsongsbetonad mat från gård till bord och återhämtande pauser utomhus.">Our secluded timber salons and private lakeside rooms provide everything you need to host focused meetings away from the rush of the city. Explore our versatile estate spaces for exclusive hire, complete with seasonal farm-to-table dining and restorative outdoor breaks.</p>
+            <a class="ev-btn" href="#event-contact" data-en="Explore meetings" data-sv="Upptäck möten">Explore meetings</a>
+          </div>
+        </article>
+        <article class="ev-type">
+          <img class="ev-type__img" src="../imgs/social-events.avif" alt="A social gathering at Lundgreen" data-alt-en="A social gathering at Lundgreen" data-alt-sv="En social sammankomst på Lundgreen" loading="lazy" />
+          <div class="ev-type__card">
+            <h3 data-en="Social events" data-sv="Sociala evenemang">Social events</h3>
+            <p data-en="From intimate family milestones to seasonal gatherings that reflect the warmth of Swedish hospitality, our exclusive estate hire is thoughtfully tailored to your vision. Simply choose the ideal setting—from candlelit cellars to open gardens—and we’ll handle the rest." data-sv="Från intima familjehögtider till säsongens sammankomster präglade av svensk gästfrihet – vårt gods formas efter era önskemål. Välj den perfekta miljön, från levande ljus i källaren till öppna trädgårdar, så tar vi hand om resten.">From intimate family milestones to seasonal gatherings that reflect the warmth of Swedish hospitality, our exclusive estate hire is thoughtfully tailored to your vision. Simply choose the ideal setting—from candlelit cellars to open gardens—and we’ll handle the rest.</p>
+            <a class="ev-btn" href="#event-contact" data-en="Explore social events" data-sv="Upptäck sociala evenemang">Explore social events</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="ev-venues" id="venues" aria-label="Event spaces" data-aria-en="Event spaces" data-aria-sv="Festlokaler">
+        <article class="ev-venue">
+          <img class="ev-venue__img" src="../imgs/Sjökanten-events.avif" alt="Sjökanten Pavilion beside the lake" data-alt-en="Sjökanten Pavilion beside the lake" data-alt-sv="Sjökanten Pavilion vid sjön" loading="lazy" />
+          <div class="ev-venue__copy">
+            <h3 data-en="Sjökanten Pavilion" data-sv="Sjökanten Pavilion">Sjökanten Pavilion</h3>
+            <p data-en="Bright and serene by the water’s edge, ideal for lakeside ceremonies, sunlit lunches, and quiet daytime gatherings." data-sv="Ljust och rofyllt vid vattenbrynet – perfekt för ceremonier vid sjön, luncher i solsken och stillsamma sammankomster dagtid.">Bright and serene by the water’s edge, ideal for lakeside ceremonies, sunlit lunches, and quiet daytime gatherings.</p>
+            <a class="ev-more" href="#event-contact"><span data-en="More details" data-sv="Läs mer">More details</span></a>
+          </div>
+        </article>
+        <article class="ev-venue ev-venue--flip">
+          <img class="ev-venue__img" src="../imgs/salogner-events.avif" alt="Lundgreen Salonger dressed for an evening celebration" data-alt-en="Lundgreen Salonger dressed for an evening celebration" data-alt-sv="Lundgreen Salonger dukad för ett kvällsfirande" loading="lazy" />
+          <div class="ev-venue__copy">
+            <h3 data-en="Lundgreen Salonger" data-sv="Lundgreen Salonger">Lundgreen Salonger</h3>
+            <p data-en="Warm Nordic timber and candlelight set the tone for wedding dinners, milestone celebrations, and evening receptions." data-sv="Varmt nordiskt trä och levande ljus skapar stämning för bröllopsmiddagar, högtider och kvällsmottagningar.">Warm Nordic timber and candlelight set the tone for wedding dinners, milestone celebrations, and evening receptions.</p>
+            <a class="ev-more" href="#event-contact"><span data-en="More details" data-sv="Läs mer">More details</span></a>
+          </div>
+        </article>
+        <article class="ev-venue">
+          <img class="ev-venue__img" src="../imgs/birch-events.webp" alt="The Birch Room overlooking the forest" data-alt-en="The Birch Room overlooking the forest" data-alt-sv="The Birch Room med utsikt över skogen" loading="lazy" />
+          <div class="ev-venue__copy">
+            <h3 data-en="The Birch Room" data-sv="The Birch Room">The Birch Room</h3>
+            <p data-en="Flooded with natural light and overlooking the forest edge, designed for focused executive meetings and strategy sessions." data-sv="Med generöst dagsljus och utsikt mot skogsbrynet – utformat för fokuserade ledningsmöten och strategisessioner.">Flooded with natural light and overlooking the forest edge, designed for focused executive meetings and strategy sessions.</p>
+            <a class="ev-more" href="#event-contact"><span data-en="More details" data-sv="Läs mer">More details</span></a>
+          </div>
+        </article>
+        <article class="ev-venue ev-venue--flip">
+          <img class="ev-venue__img" src="../imgs/special-format1-events.avif" alt="A candlelit private dining room" data-alt-en="A candlelit private dining room" data-alt-sv="En privat matsal med levande ljus" loading="lazy" />
+          <div class="ev-venue__copy">
+            <h3 data-en="Stenkällaren" data-sv="Stenkällaren">Stenkällaren</h3>
+            <p data-en="An intimate candlelit cellar suited to private tastings, wine and cider pairings, and discreet evening dinners." data-sv="En intim källare med levande ljus, lämpad för privata provningar, vin- och ciderkombinationer samt avskilda kvällsmiddagar.">An intimate candlelit cellar suited to private tastings, wine and cider pairings, and discreet evening dinners.</p>
+            <a class="ev-more" href="#event-contact"><span data-en="More details" data-sv="Läs mer">More details</span></a>
+          </div>
+        </article>
+        <article class="ev-venue">
+          <img class="ev-venue__img" src="../imgs/glasshouse-events.avif" alt="The Glasshouse Terrace surrounded by gardens" data-alt-en="The Glasshouse Terrace surrounded by gardens" data-alt-sv="The Glasshouse Terrace omgiven av trädgårdar" loading="lazy" />
+          <div class="ev-venue__copy">
+            <h3 data-en="The Glasshouse Terrace" data-sv="The Glasshouse Terrace">The Glasshouse Terrace</h3>
+            <p data-en="Surrounded by heirloom plantings and botanical calm, well suited for welcome drinks, garden breakfasts, and intimate celebrations." data-sv="Omgiven av äldre planteringar och rogivande grönska – en fin plats för välkomstdrinkar, frukostar i trädgården och intima firanden.">Surrounded by heirloom plantings and botanical calm, well suited for welcome drinks, garden breakfasts, and intimate celebrations.</p>
+            <a class="ev-more" href="#event-contact"><span data-en="More details" data-sv="Läs mer">More details</span></a>
+          </div>
+        </article>
+        <article class="ev-venue ev-venue--flip">
+          <img class="ev-venue__img" src="../imgs/lakefront-grounds-events.avif" alt="Meadow and lakefront grounds at Lundgreen" data-alt-en="Meadow and lakefront grounds at Lundgreen" data-alt-sv="Ängar och strand vid Lundgreen" loading="lazy" />
+          <div class="ev-venue__copy">
+            <h3 data-en="Meadow &amp; Lakefront Grounds" data-sv="Ängar &amp; strand">Meadow &amp; Lakefront Grounds</h3>
+            <p data-en="Open Swedish fields and quiet shorelines offering a natural backdrop for summer weddings, vows outdoors, and seasonal gatherings." data-sv="Öppna svenska ängar och stilla stränder ger en naturlig inramning för sommarbröllop, löften utomhus och säsongens sammankomster.">Open Swedish fields and quiet shorelines offering a natural backdrop for summer weddings, vows outdoors, and seasonal gatherings.</p>
+            <a class="ev-more" href="#event-contact"><span data-en="More details" data-sv="Läs mer">More details</span></a>
+          </div>
+        </article>
+      </section>
+
+      <section class="ev-formats" id="formats" aria-labelledby="ev-formats-title">
+        <h2 id="ev-formats-title" data-en="Special formats" data-sv="Särskilda upplevelser">Special formats</h2>
+        <div class="ev-formats__list">
+          <article class="ev-format">
+            <img class="ev-format__img" src="../imgs/special-format1-events.avif" alt="A private wedding dinner at Lundgreen" data-alt-en="A private wedding dinner at Lundgreen" data-alt-sv="En privat bröllopsmiddag på Lundgreen" loading="lazy" />
+            <div class="ev-format__copy">
+              <h3 data-en="Weddings &amp; Private Dinners" data-sv="Bröllop &amp; privata middagar">Weddings &amp; Private Dinners</h3>
+              <p data-en="Whether planning a weekend wedding or an intimate family celebration, our team tailors menus, floral styling, cellar pairings, and pacing to your vision." data-sv="Oavsett om ni planerar ett bröllop över en helg eller ett intimt familjefirande anpassar vårt team menyer, blomsterarrangemang, dryckesmenyer och upplägg efter era önskemål.">Whether planning a weekend wedding or an intimate family celebration, our team tailors menus, floral styling, cellar pairings, and pacing to your vision.</p>
+              <a class="ev-more" href="#event-contact"><span data-en="More details" data-sv="Läs mer">More details</span></a>
+            </div>
+          </article>
+          <article class="ev-format">
+            <img class="ev-format__img" src="../imgs/special-format2-events.avif" alt="A quiet lakeside sauna experience" data-alt-en="A quiet lakeside sauna experience" data-alt-sv="En stillsam bastuupplevelse vid sjön" loading="lazy" />
+            <div class="ev-format__copy">
+              <h3 data-en="Wrap Up With Stillness" data-sv="Avsluta i stillhet">Wrap Up With Stillness</h3>
+              <p data-en="Extend a meeting or celebration with a wood-fired lakeside sauna ritual, a guided birch forest walk, or an unhurried farm-to-table farewell breakfast." data-sv="Förläng mötet eller firandet med en vedeldad basturitual vid sjön, en guidad promenad i björkskogen eller en avspänd avskedsfrukost med råvaror från gården.">Extend a meeting or celebration with a wood-fired lakeside sauna ritual, a guided birch forest walk, or an unhurried farm-to-table farewell breakfast.</p>
+              <a class="ev-more" href="#event-contact"><span data-en="More details" data-sv="Läs mer">More details</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="ev-contact" id="event-contact" aria-labelledby="ev-contact-title">
+        <h2 id="ev-contact-title" data-en="Get in touch with us" data-sv="Kontakta oss">Get in touch with us</h2>
+        <p data-en="Please get in touch if you have any questions about hosting a wedding, private event, or group gathering at Lundgreen Hotel, or to request a tailored proposal." data-sv="Hör gärna av dig om du har frågor om bröllop, privata evenemang eller gruppsammankomster på Lundgreen Hotel, eller vill få ett skräddarsytt förslag.">Please get in touch if you have any questions about hosting a wedding, private event, or group gathering at Lundgreen Hotel, or to request a tailored proposal.</p>
+        <a class="ev-more" href="#contact"><span data-en="Contact" data-sv="Kontakt">Contact</span></a>
+      </section>
+    </main>
+    <footer class="site-footer" id="contact">
+      <div class="site-footer__brand">
+        <a class="brand brand--footer" href="../index.html" aria-label="Back to top">
+          <img src="../imgs/lundgreen-logo.png" alt="Lundgreen Hotel" />
+        </a>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation" data-aria-en="Footer navigation" data-aria-sv="Sidfotsmeny">
+        <div class="footer-nav__group">
+          <p class="footer-nav__label" data-en="Explore" data-sv="Upptäck">Explore</p>
+          <a href="../index.html#booking" data-en="Book a stay" data-sv="Boka vistelse">Book a stay</a>
+          <a href="../Rooms%20Pages/OurRooms.html" data-en="Our Suites &amp; Chalets" data-sv="Våra sviter &amp; chalets">Our Suites &amp; Chalets</a>
+          <a href="../Dining%20Pages/Dining.html" data-en="Dining" data-sv="Mat &amp; dryck">Dining</a>
+          <a href="../Experience%20Pages/Experience.html" data-en="Experiences" data-sv="Upplevelser">Experiences</a>
+          <a href="../Dayuse%20Pages/Dayuse.html" data-en="Day Use" data-sv="Dagsbesök">Day Use</a>
+          <a href="#contact" data-en="Contact &amp; Location" data-sv="Kontakt &amp; hitta hit">Contact &amp; Location</a>
+        </div>
+        <div class="footer-nav__group">
+          <p class="footer-nav__label" data-en="More about Lundgreen" data-sv="Mer om Lundgreen">More about Lundgreen</p>
+          <a href="../index.html" data-en="Our Story" data-sv="Vår historia">Our Story</a>
+          <a href="Events.html" data-en="Weddings &amp; Events" data-sv="Bröllop &amp; event">Weddings &amp; Events</a>
+          <a href="Events.html" data-en="Corporate Gatherings" data-sv="Företagsevent">Corporate Gatherings</a>
+          <a href="../index.html#gallery" data-en="Gallery" data-sv="Galleri">Gallery</a>
+          <a href="../index.html#booking" data-en="Booking &amp; Cancellation Policy" data-sv="Boknings- &amp; avbokningsvillkor">Booking &amp; Cancellation Policy</a>
+          <a href="#contact" data-en="Privacy Policy" data-sv="Integritetspolicy">Privacy Policy</a>
+        </div>
+      </nav>
+
+      <div class="newsletter" id="newsletter">
+        <p class="eyebrow" data-en="Letters from Lundgreen" data-sv="Hälsningar från Lundgreen">Letters from Lundgreen</p>
+        <p data-en="Discover seasonal experiences, country-side stories and special stays, delivered to your inbox." data-sv="Få säsongens upplevelser, berättelser från landsbygden och utvalda vistelser direkt till din inkorg.">Discover seasonal experiences, country-side stories and special stays, delivered to your inbox.</p>
+        <span class="text-link" data-en="Sign up" data-sv="Prenumerera">Sign up</span>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-socials" role="group" aria-label="Social media" data-aria-en="Social media" data-aria-sv="Sociala medier">
+          <img src="../imgs/instagram.png" alt="Instagram" />
+          <img src="../imgs/linkedin.png" alt="LinkedIn" />
+        </div>
+        <small>&copy; 2026 Lundgreen Hotel</small>
+      </div>
+    </footer>
+</body>
+</html>
