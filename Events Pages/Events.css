@@ -11,6 +11,7 @@
 }
 
 .ev-more {
+  position: relative;
   display: inline-flex;
   align-items: center;
   font-size: clamp(0.95rem, 1.35vw, 1.12rem);
@@ -19,7 +20,29 @@
   text-transform: uppercase;
 }
 
+.ev-more::after,
+.ev-btn::after {
+  position: absolute;
+  right: 0;
+  bottom: -3px;
+  left: 0;
+  height: 1px;
+  background: currentColor;
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 200ms ease;
+}
+
+.ev-more:hover::after,
+.ev-more:focus-visible::after,
+.ev-btn:hover::after,
+.ev-btn:focus-visible::after {
+  transform: scaleX(1);
+}
+
 .ev-btn {
+  position: relative;
   display: inline-flex;
   min-height: 45px;
   align-items: center;
@@ -40,6 +63,19 @@
 .ev-btn:hover {
   transform: translateY(-2px);
   background: var(--forest-deep);
+}
+
+.ev-btn::after {
+  right: 22px;
+  bottom: 9px;
+  left: 22px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ev-more::after,
+  .ev-btn::after {
+    transition: none;
+  }
 }
 
 .ev-types {
