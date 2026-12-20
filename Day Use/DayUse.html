@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lundgreen - Day Use</title>
     <link rel="stylesheet" href="../style.css">
-    <link rel="stylesheet" href="../css/DayUse.css">
+    <link rel="stylesheet" href="DayUse.css">
     <link rel="icon" type="image/png" href="../imgs/lundgreen-logo.png">
-    <script src="../js/DayUse.js" defer></script>
+    <script src="DayUse.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -49,10 +49,127 @@
         <div class="hero__shade"></div>
 
         <div class="hero__content">
-          <h1 id="hero-title" data-en="Gastronomy &amp; Seasons" data-sv="Gastronomi &amp; säsonger">A Day at the Estate</h1>
-          <p data-en="Discover artisanal dining rooted in Swedish tradition, organic ingredients, and unhurried moments." data-sv="Upptäck gastronomi med rötter i svensk tradition, ekologiska råvaror och stunder i lugn takt.">Unwind with forest walks, lakeside rituals, and seasonal Nordic cuisine without an overnight stay.</p>
+          <h1 id="hero-title" data-en="A Day at the Estate" data-sv="En dag på gården">A Day at the Estate</h1>
+          <p data-en="Unwind with forest walks, lakeside rituals, and seasonal Nordic cuisine without an overnight stay." data-sv="Koppla av med skogspromenader, stunder vid sjön och nordiska smaker i säsong – utan att övernatta.">Unwind with forest walks, lakeside rituals, and seasonal Nordic cuisine without an overnight stay.</p>
+        </div>
+    </section>
+
+      <section class="du-intro" id="book" aria-labelledby="du-intro-title">
+        <p class="eyebrow" id="du-intro-title" data-en="A little time, wonderfully spent" data-sv="En stund att verkligen njuta av">A little time, wonderfully spent</p>
+        <p class="du-lead" data-en="Step away from the everyday and spend an unhurried day across our Swedish estate. From lakeside rituals and quiet forest trails to seasonal farm-to-table dining, every visit invites you to slow down and feel restored." data-sv="Lämna vardagen bakom dig och tillbringa en lugn dag på vår svenska gård. Från stunder vid sjön och stilla skogsstigar till mat från gård till bord i säsong – varje besök bjuder in till återhämtning.">Step away from the everyday and spend an unhurried day across our Swedish estate. From lakeside rituals and quiet forest trails to seasonal farm-to-table dining, every visit invites you to slow down and feel restored.</p>
+        <a class="button du-book" href="../index.html#booking" data-en="Book your day" data-sv="Boka din dag">Book your day</a>
+      </section>
+
+      <section class="rc" aria-roledescription="carousel" aria-labelledby="rc-title">
+        <div class="rc__head">
+          <h2 id="rc-title" data-en="Reserved for the remarkable" data-sv="Stunder utöver det vanliga">Reserved for the remarkable</h2>
+          <div class="rc__arrows">
+            <button class="rc__btn rc__btn--prev" type="button" aria-label="Previous experience" data-aria-en="Previous experience" data-aria-sv="Föregående upplevelse" disabled>
+              <img src="../imgs/arrow-room.png" alt="" aria-hidden="true">
+            </button>
+            <button class="rc__btn rc__btn--next" type="button" aria-label="Next experience" data-aria-en="Next experience" data-aria-sv="Nästa upplevelse">
+              <img src="../imgs/arrow-room.png" alt="" aria-hidden="true">
+            </button>
+          </div>
+        </div>
+        <div class="rc__viewport">
+          <div class="rc__track">
+            <article class="rc-card" role="button" tabindex="0" aria-pressed="false" aria-label="Lakeside sauna rituals" data-aria-en="Lakeside sauna rituals" data-aria-sv="Basturitualer vid sjön">
+              <img src="../imgs/sauna-experience.avif" alt="" loading="lazy">
+              <h3 data-en="Lakeside sauna rituals" data-sv="Basturitualer vid sjön">Lakeside sauna rituals</h3>
+            </article>
+            <article class="rc-card is-active" role="button" tabindex="0" aria-pressed="true" aria-label="Forest walks and birch trails" data-aria-en="Forest walks and birch trails" data-aria-sv="Skogspromenader bland björkar">
+              <img src="../imgs/floresta-betulas-experience.avif" alt="" loading="lazy">
+              <h3 data-en="Forest walks &amp; birch trails" data-sv="Skogspromenader bland björkar">Forest walks &amp; birch trails</h3>
+            </article>
+            <article class="rc-card" role="button" tabindex="0" aria-pressed="false" aria-label="Seasonal farm-to-table dining" data-aria-en="Seasonal farm-to-table dining" data-aria-sv="Mat från gård till bord i säsong">
+              <img src="../imgs/farm-food-home.jpg" alt="" loading="lazy">
+              <h3 data-en="Seasonal farm-to-table dining" data-sv="Mat från gård till bord i säsong">Seasonal farm-to-table dining</h3>
+            </article>
+            <article class="rc-card" role="button" tabindex="0" aria-pressed="false" aria-label="Quiet hours in the spa" data-aria-en="Quiet hours in the spa" data-aria-sv="Lugna stunder i spat">
+              <img src="../imgs/spa-home.jpg" alt="" loading="lazy">
+              <h3 data-en="Quiet hours in the spa" data-sv="Lugna stunder i spat">Quiet hours in the spa</h3>
+            </article>
+            <article class="rc-card" role="button" tabindex="0" aria-pressed="false" aria-label="Lakeside picnic baskets" data-aria-en="Lakeside picnic baskets" data-aria-sv="Picknickkorgar vid sjön">
+              <img src="../imgs/lakefront-grounds-events.avif" alt="" loading="lazy">
+              <h3 data-en="Lakeside picnic baskets" data-sv="Picknickkorgar vid sjön">Lakeside picnic baskets</h3>
+            </article>
+            <article class="rc-card" role="button" tabindex="0" aria-pressed="false" aria-label="Winter fires and candlelight" data-aria-en="Winter fires and candlelight" data-aria-sv="Vintereldar och levande ljus">
+              <img src="../imgs/festive-sesonal-day-use.avif" alt="" loading="lazy">
+              <h3 data-en="Winter fires &amp; candlelight" data-sv="Vintereldar &amp; levande ljus">Winter fires &amp; candlelight</h3>
+            </article>
+          </div>
         </div>
       </section>
+
+      <section class="split" aria-labelledby="night-title">
+        <div class="split__img">
+          <img src="../imgs/night-day-use.avif" alt="A peaceful evening at the Lundgreen estate" loading="lazy">
+        </div>
+        <div class="split__copy">
+          <p class="eyebrow" data-en="Make a little more time" data-sv="Ge dig själv lite mer tid">Make a little more time</p>
+          <h2 id="night-title" data-en="A night on us" data-sv="En natt på köpet">A night on us</h2>
+          <p data-en="Stay with us during the quiet winter months, and we’ll gift you a complimentary fourth night. More time to linger by the lake, savour seasonal harvests, and experience the unhurried care that makes our Swedish estate so restorative." data-sv="Bo hos oss under vinterns stilla månader och få den fjärde natten utan kostnad. Mer tid vid sjön, för säsongens skörd och för den omsorgsfulla rytm som gör vår svenska gård så rogivande.">Stay with us during the quiet winter months, and we’ll gift you a complimentary fourth night. More time to linger by the lake, savour seasonal harvests, and experience the unhurried care that makes our Swedish estate so restorative.</p>
+          <a class="pill" href="../Rooms%20Pages/OurRooms.html"><span data-en="Explore our stays" data-sv="Upptäck våra boenden">Explore our stays</span><img src="../imgs/arrow-room.png" alt="" aria-hidden="true"></a>
+        </div>
+      </section>
+
+      <section class="split split--reverse" aria-labelledby="season-title">
+        <div class="split__img">
+          <img src="../imgs/festive-sesonal-day-use.avif" alt="Seasonal lights and festive details at Lundgreen" loading="lazy">
+        </div>
+        <div class="split__copy">
+          <p class="eyebrow" data-en="A season to remember" data-sv="En säsong att minnas">A season to remember</p>
+          <h2 id="season-title" data-en="Winter &amp; candlelight" data-sv="Vinter &amp; levande ljus">Winter &amp; candlelight</h2>
+          <p data-en="Pine garlands and candlelight bring quiet warmth to the estate in winter. Join us for a fireside retreat or a seasonal celebration by the lake, and make room for moments worth remembering." data-sv="Tallgirlanger och levande ljus sprider stilla värme över gården om vintern. Välkommen till en stund vid brasan eller ett säsongsfirande vid sjön – och till ögonblick att minnas.">Pine garlands and candlelight bring quiet warmth to the estate in winter. Join us for a fireside retreat or a seasonal celebration by the lake, and make room for moments worth remembering.</p>
+          <a class="pill" href="../index.html#events"><span data-en="Explore the season" data-sv="Upptäck säsongen">Explore the season</span><img src="../imgs/arrow-room.png" alt="" aria-hidden="true"></a>
+        </div>
+      </section>
+
+      <section class="collection" aria-labelledby="collection-title">
+        <p class="collection__kicker" data-en="Lundgreen collection" data-sv="Lundgreen Collection">Lundgreen collection</p>
+        <h2 id="collection-title" data-en="For every kind of wonderful" data-sv="För varje underbar stund">For every kind of wonderful</h2>
+        <div class="collection__grid">
+          <article class="collection__col">
+            <div class="collection__img"><img src="../imgs/brasserie-dining.avif" alt="A beautifully prepared seasonal meal" loading="lazy"></div>
+            <div class="collection__card">
+              <p class="collection__eyebrow" data-en="Dining" data-sv="Mat &amp; dryck">Dining</p>
+              <h3 data-en="Where the harvest is simply the beginning" data-sv="Där skörden bara är början">Where the harvest is simply the beginning</h3>
+              <p data-en="From Lundgreen Salonger to the waterside at Sjökanten, discover places where seasonal ingredients, good company, and unhurried moments come together." data-sv="Från Lundgreen Salonger till Sjökanten – upptäck platser där säsongens råvaror, gott sällskap och stunder utan brådska möts.">From Lundgreen Salonger to the waterside at Sjökanten, discover places where seasonal ingredients, good company, and unhurried moments come together.</p>
+              <a class="pill" href="../Dining%20Pages/Dining.html"><span data-en="Explore dining" data-sv="Upptäck mat &amp; dryck">Explore dining</span><img src="../imgs/arrow-room.png" alt="" aria-hidden="true"></a>
+            </div>
+          </article>
+          <article class="collection__col">
+            <div class="collection__img"><img src="../imgs/lakefront-grounds-events.avif" alt="The estate grounds beside the lake" loading="lazy"></div>
+            <div class="collection__card">
+              <p class="collection__eyebrow" data-en="Occasions" data-sv="Tillfällen">Occasions</p>
+              <h3 data-en="Only the unforgettable will do" data-sv="Bara det oförglömliga duger">Only the unforgettable will do</h3>
+              <p data-en="From intimate celebrations to executive retreats, we shape each gathering around the people and moments that matter." data-sv="Från intima firanden till företagsretreater – vi formar varje sammankomst kring människorna och stunderna som betyder mest.">From intimate celebrations to executive retreats, we shape each gathering around the people and moments that matter.</p>
+              <a class="pill" href="../index.html#events"><span data-en="Explore occasions" data-sv="Upptäck våra tillfällen">Explore occasions</span><img src="../imgs/arrow-room.png" alt="" aria-hidden="true"></a>
+            </div>
+          </article>
+          <article class="collection__col">
+            <div class="collection__img"><img src="../imgs/sauna-experience.avif" alt="A quiet sauna experience surrounded by nature" loading="lazy"></div>
+            <div class="collection__card">
+              <p class="collection__eyebrow" data-en="Spa &amp; wellness" data-sv="Spa &amp; välmående">Spa &amp; wellness</p>
+              <h3 data-en="Stillness as a ritual" data-sv="Stillhet som en ritual">Stillness as a ritual</h3>
+              <p data-en="Find your own kind of renewal, from a wood-fired sauna by the lake to a forest trail and a moment to breathe." data-sv="Hitta din egen väg till återhämtning – från vedeldad bastu vid sjön till en skogsstig och en stund att bara andas.">Find your own kind of renewal, from a wood-fired sauna by the lake to a forest trail and a moment to breathe.</p>
+              <a class="pill" href="../Experience%20Pages/Experience.html"><span data-en="Explore wellness" data-sv="Upptäck välmående">Explore wellness</span><img src="../imgs/arrow-room.png" alt="" aria-hidden="true"></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="gift" aria-labelledby="gift-title">
+        <div class="gift__img"><img src="../imgs/gifts-day-use.avif" alt="A thoughtful gift inspired by a stay at Lundgreen" loading="lazy"></div>
+        <article class="gift__card">
+          <p class="collection__eyebrow" data-en="Gifts &amp; experiences" data-sv="Presenter &amp; upplevelser">Gifts &amp; experiences</p>
+          <h2 id="gift-title" data-en="A piece of Swedish stillness" data-sv="En bit svensk stillhet">A piece of Swedish stillness</h2>
+          <p data-en="Give someone an invitation to slow down. From lakeside sauna rituals and farm-to-table lunches to unhurried forest escapes, a Lundgreen gift voucher makes room for something meaningful." data-sv="Ge bort en inbjudan att sakta ner. Från basturitualer vid sjön och måltider från gård till bord till stilla skogsutflykter – ett presentkort från Lundgreen ger plats åt något meningsfullt.">Give someone an invitation to slow down. From lakeside sauna rituals and farm-to-table lunches to unhurried forest escapes, a Lundgreen gift voucher makes room for something meaningful.</p>
+          <a class="pill" href="../Experience%20Pages/Experience.html"><span data-en="Explore experiences" data-sv="Upptäck upplevelser">Explore experiences</span><img src="../imgs/arrow-room.png" alt="" aria-hidden="true"></a>
+        </article>
+      </section>
+
     </main>
     <footer class="site-footer" id="contact">
       <div class="site-footer__brand">
